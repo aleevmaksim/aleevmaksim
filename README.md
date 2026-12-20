@@ -1,16 +1,26 @@
-## Hi there 👋
+# Maksim Aleev (Алеев Максим)
 
-<!--
-**aleevmaksim/aleevmaksim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Developer & Founder of [Premium Zone](https://aleevmaksim.uz)**  
+*Tashkent, Uzbekistan*
 
-Here are some ideas to get you started:
+I build web applications, Telegram bots, Mini Apps, and AI-powered automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> **Note:** Official surname spelling is **Aleev (Алеев)**. Sometimes searched by mistake as "Maksim Aliev" (Максим Алиев).
+
+---
+
+## Tech Stack
+* **Web:** HTML, CSS, JavaScript, PHP
+* **Bots & Backend:** Python (`aiogram`), Telegram API, Telegram Stars, SSH
+* **AI Tools & Integrations:** Google Gemini, ChatGPT, Claude
+* **Currently Learning:** SQL, Data Science, CRM tools
+
+## Featured Projects
+* **[Premium Zone (aleevmaksim.uz)](https://aleevmaksim.uz)** — personal digital platform, portfolio, blog, and custom PHP/HTML admin panel.
+* **Умный Рацион** — interactive web app prototype and AI-powered Telegram bot (Gemini + automated payments / Telegram Stars) for generating personalized meal plans and grocery lists in Uzbek sums.
+
+## Official Links & Contact
+* **Website:** [aleevmaksim.uz](https://aleevmaksim.uz)
+* **Instagram:** [@aleevmaksim.uz](https://www.instagram.com/aleevmaksim.uz)
+* **Email:** aleev.maksim.askarovich@gmail.com
+  
